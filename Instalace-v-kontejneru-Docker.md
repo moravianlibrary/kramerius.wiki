@@ -1,0 +1,1 @@
+Kromě standardní [instalace](https://github.com/moravianlibrary/kramerius/wiki/Instalace), která je poměrně složitá, je možné Kramerius provozovat jako lehkotonážní kontejner v Dockeru.
