@@ -6,17 +6,23 @@ Celá instalace Krameria je zabalená v kontejneru a nemusíte se tedy starat o 
 
 Doporučujeme použít Ubuntu server verze 14.04 LTS. Od této verze Ubuntu již existuje instalační balíček a není nutné přidávat repozitář Dockeru do zdrojů. Docker lze provozovat i v Debian, ale u něho je nutné nejprve aktualizovat jádro na verzi 3.10+. Další možné OS pro běh Dockeru: RedHat, CoreOS.
 
+**Příprava OS**
+Připravte si server, který by měl mít parametry dostatečné pro běh Krameria (8GB RAM+, 2 jádra+, HDD 20 GB). Ideální bude, pokud budete mít k dispozici další disk, kam budete ukládat digitální obsah, metadata a konfigurační soubory. Jeho velikost zvolte s ohledem na velikost vaší sbírky. Disk naformátujte na EXT4 a na konci instalace k němu připojte adresář /kramerius-data/.
+
 **Instalace Dockeru:**
 `sudo apt-get install docker.io`
 
 **Kramerius se spustí příkazem:**
 `docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
 
-Docker si stáhne všechny potřebné balíčky a naistaluje Fedoru, Apache a Kramerius. Upraví také všechna potřebná nastavení v konfiguračních souborech. Nemusíte se tedy již o nic starat. Nastavení a data budou uložena do trvalého adresáře /kramerius-data. Takže i po vypnutí nebo odinstalování Dockeru zůstanou k dispozici. Tento adresář můžete zahrnout do systému vašcih záloh a v případě případných problémů s Dockerem bude migrace na jiný stroj jednoduchý a velmi rychlý.
+Docker si stáhne všechny potřebné balíčky a nainstaluje Fedoru, Apache a Kramerius. Upraví také všechna potřebná nastavení v konfiguračních souborech. Nemusíte se tedy již o nic starat. Nastavení a data budou uložena do trvalého adresáře /kramerius-data. Takže i po vypnutí nebo odinstalování Dockeru zůstanou k dispozici. 
 
 Pravděpodobně budete chtít, aby se Kramerius spouštěl automaticky při startu systému. V tom případě bude nutné upravit soubor /etc/rc.local.
 
 **Přidáte do něho tedy řádek:**
 `docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
 a uložíte. Pokud nyní zkusíte váš server restartovat měl by se Kramerius spustit sám. 
+
+**Důležité upozornění**
+Všechna hesla jsou nastavena při každé instalaci stejně. Je tedy nutné změnit heslo do administrace Krameria (krameriusAdmin). 
 
