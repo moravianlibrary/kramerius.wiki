@@ -12,6 +12,6 @@ Docker si stáhne všechny potřebné balíčky a naistaluje Fedoru, Apache a Kr
 Pravděpodobně budete chtít, aby se Kramerius spouštěl automaticky při startu systému. V tom případě bude nutné upravit soubor /etc/rc.local.
 
 **Přidáte do něho tedy řádek:**
-`docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash
+`docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
 a uložíte. Pokud nyní zkusíte váš server restartovat měl by se Kramerius spustit sám. 
 
