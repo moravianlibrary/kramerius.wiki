@@ -1,7 +1,16 @@
 Dokument není hotový. Přijdťe prosím 28.4.2013
 
-Doporučujeme použít ubuntu verze 14.04 LTS. Do něho nainstalovat Docker.
-`apt-get install docker.io`
+Doporučujeme použít Ubuntu server verze 14.04 LTS. Od této verze Ubuntu již existuje instalační balíček a není nutné přidávat repozitář Dockeru do zdrojů. 
+**Instalace Dockeru:**
+`sudo apt-get install docker.io`
 
-Kramerius se spustí příkazem:
-`docker run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
+**Kramerius se spustí příkazem:**
+`docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
+
+Docker si stáhne všechny potřebné balíčky a naistaluje Fedoru, Apache a Kramerius. Upraví také všechna potřebná nastavení v konfiguračních souborech. Nemusíte se tedy již o nic starat. Nastavení a data budou uložena do trvalého adresáře /kramerius-data. Takže i po vypnutí nebo odinstalování Dockeru zůstanou k dispozici. Tento adresář můžete zahrnout do systému vašcih záloh a v případě případných problémů s Dockerem bude migrace na jiný stroj jednoduchý a velmi rychlý.
+
+Pravděpodobně budete chtít, aby se Kramerius spouštěl automaticky při startu systému. V tom případě bude nutné upravit soubor /etc/rc.local.
+**Přidáte do něho tedy řádek:**
+`docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash
+a uložíte. Pokud nyní zkusíte váš server restartovat měl by se Kramerius spustit sám. 
+
