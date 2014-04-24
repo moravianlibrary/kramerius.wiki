@@ -1,6 +1,7 @@
 Dokument není hotový. Přijdťe prosím 28.4.2013
 
 **Výhody použití Dockeru**
+
 Celá instalace Krameria je zabalená v kontejneru a nemusíte se tedy starat o různé prerekvizity a závyslosti. Kontejner obsahuje otestované prostředí a vše, co je nutné pro stabilní běh digitální knihovny. Pokud se v kontejneru provedou nějaké změny (aktualizace, úpravy), stačí použít příkazu `pull` a všechny změny se obratem projeví ve vaší instalaci. Díky celkovému konceptu řešení je migrace, zálohování a obhova systému velmi rychlá a jednoduchá.
 
 Doporučujeme použít Ubuntu server verze 14.04 LTS. Od této verze Ubuntu již existuje instalační balíček a není nutné přidávat repozitář Dockeru do zdrojů. 
