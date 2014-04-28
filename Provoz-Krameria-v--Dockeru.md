@@ -2,7 +2,7 @@
 
 Celá instalace Krameria je zabalená v kontejneru a nemusíte se tedy starat o různé prerekvizity a závislosti. Kontejner obsahuje otestované prostředí a vše, co je nutné pro stabilní běh digitální knihovny. Pokud se v kontejneru provedou nějaké změny (aktualizace, úpravy), stačí použít příkazu `pull` a všechny změny se obratem projeví ve vaší instalaci. Díky celkovému konceptu řešení je migrace, zálohování a obhova systému velmi rychlá a jednoduchá.
 
-Doporučujeme použít Ubuntu server verze 14.04 LTS. Od této verze Ubuntu již existuje instalační balíček a není nutné přidávat repozitář Dockeru do zdrojů. Docker lze provozovat i v Debian, ale u něho je nutné nejprve aktualizovat jádro na verzi 3.10+. 
+Doporučujeme použít Ubuntu server verze 14.04 LTS. Od této verze Ubuntu již existuje instalační balíček a není nutné přidávat repozitář Dockeru do zdrojů. Docker lze provozovat i v Debian, ale u něho je nutné nejprve aktualizovat jádro na verzi 3.10+. Ověřený návod pro Debian Wheezy, který obsahuje i postup aktualizace jádra je [zde](http://doduck.com/docker-install-on-debian-7/) (anglicky). 
 Další možné OS pro běh Dockeru: 
 * CoreOS
 * RedHat
