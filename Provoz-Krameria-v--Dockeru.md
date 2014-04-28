@@ -7,9 +7,9 @@ Další možné OS pro běh Dockeru:
 * CoreOS
 * RedHat
 
-
 **Příprava OS**
 Připravte si server, který by měl mít parametry dostatečné pro běh Krameria (8GB RAM+, 2 jádra+, HDD 20 GB). Ideální bude, pokud budete mít k dispozici další disk, kam budete ukládat digitální obsah, metadata a konfigurační soubory. Jeho velikost zvolte s ohledem na velikost vaší sbírky. Disk naformátujte na EXT4 a na konci instalace k němu připojte adresář /kramerius-data/.
+
 
 **Instalace Dockeru:**
 `sudo apt-get install docker.io`
@@ -24,6 +24,10 @@ Pravděpodobně budete chtít, aby se Kramerius spouštěl automaticky při star
 **Přidáte do něho tedy řádek:**
 `docker.io run -v /kramerius-data:/kramerius-data -t -i -p 80:80 martinrumanek/kramerius /bin/bash`
 a uložíte. Pokud nyní zkusíte váš server restartovat měl by se Kramerius spustit sám. 
+
+**Vypnutí služby mlocate (volitelný krok):**
+Služba mlocate indexuje obsah disku (potřebné pro utilitu `locate`). Vzhledem ke spoustě malých souborů, které úložiště Krameria používá je velmi vhodné tuto služby vypnout (generuje netriviální zátěž disku).
+`sudo chmod -x /etc/cron.daily/mlocate`
 
 **Důležité upozornění**
 Všechna hesla jsou nastavena při každé instalaci stejně. Je tedy nutné změnit heslo do administrace Krameria (krameriusAdmin). 
