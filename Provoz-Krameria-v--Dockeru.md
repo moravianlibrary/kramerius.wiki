@@ -12,7 +12,7 @@ Připravte si server, který by měl mít parametry dostatečné pro běh Kramer
 Ačkoliv je Docker součástí oficiálního repozitáře Ubuntu, je tato verze příliš zastaralá. Aktuální Docker nainstalujete příkazem:
 `curl -s https://get.docker.io/ubuntu/ | sudo sh`
 
-**Meditor se spustí příkazem:**
+**Kramerius se spustí příkazem:**
 `docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 martinrumanek/kramerius /init.sh`
 
 **Aktualizace Krameria**
