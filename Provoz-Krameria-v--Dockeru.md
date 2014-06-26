@@ -15,9 +15,6 @@ Ačkoliv je Docker součástí oficiálního repozitáře Ubuntu, je tato verze 
 **Meditor se spustí příkazem:**
 `docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 martinrumanek/kramerius /init.sh`
 
-**Konfigurace MEditoru**
-Po prvním spuštění je nutné MEditor nakonfigurovat. Konfigurační soubor se nachází na cestě /meditor-data/.meditor/configuration.properties.
-
 **Aktualizace Krameria**
 Při aktualizaci je nutné stáhnout nový obraz příkazem
 `docker.io pull martinrumanek/kramerius`
