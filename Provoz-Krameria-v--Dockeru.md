@@ -12,10 +12,11 @@ Připravte si server, který by měl mít parametry dostatečné pro běh Kramer
 Ačkoliv je Docker součástí oficiálního repozitáře Ubuntu, je tato verze příliš zastaralá. Aktuální Docker nainstalujete příkazem:
 `curl -s https://get.docker.io/ubuntu/ | sudo sh`
 
-**Kramerius se spustí příkazem:**
+**Meditor se spustí příkazem:**
 `docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 martinrumanek/kramerius /init.sh`
 
-Docker si stáhne všechny potřebné balíčky a nainstaluje Fedoru, Apache a Kramerius. Upraví také všechna potřebná nastavení v konfiguračních souborech. Nemusíte se tedy již o nic starat. Nastavení a data budou uložena do trvalého adresáře /kramerius-data. Takže i po vypnutí nebo odinstalování Dockeru zůstanou k dispozici. 
+**Konfigurace MEditoru**
+Po prvním spuštění je nutné MEditor nakonfigurovat. Konfigurační soubor se nachází na cestě /meditor-data/.meditor/configuration.properties.
 
 **Aktualizace Krameria**
 Při aktualizaci je nutné stáhnout nový obraz příkazem
