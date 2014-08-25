@@ -13,13 +13,13 @@ Ačkoliv je Docker součástí oficiálního repozitáře Ubuntu, je tato verze 
 `curl -s https://get.docker.io/ubuntu/ | sudo sh`
 
 **Kramerius se spustí příkazem:**
-`docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 martinrumanek/kramerius /init.sh`
+`docker run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 moravianlibrary/kramerius /init.sh`
 
 **Aktualizace Krameria**
 Při aktualizaci je nutné stáhnout nový obraz příkazem
-`docker.io pull martinrumanek/kramerius`
+`docker pull moravianlibrary/kramerius`
 Po té je nutné Krameria restartovat. Prvně si zjistíme jméno kontejneru příkazem
-`docker.io ps` jméno kontejneru (zpravidla jméno matematika/fyzika doplněné nějakým vtipným adjektivem). Následně kontejner vypneme příkazem `docker.io stop jméno` a zapneme standardně příkazem `docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 martinrumanek/kramerius /init.sh`.
+`docker ps` jméno kontejneru (zpravidla jméno matematika/fyzika doplněné nějakým vtipným adjektivem). Následně kontejner vypneme příkazem `docker stop jméno` a zapneme standardně příkazem `docker.io run -v /kramerius-data:/kramerius-data  -t -i -p 80:80 moravianlibrary/kramerius /init.sh`.
 
 
 **Vypnutí služby mlocate (volitelný krok):**
@@ -27,7 +27,7 @@ Služba mlocate indexuje obsah disku (potřebné pro utilitu `locate`). Vzhledem
 `sudo chmod -x /etc/cron.daily/mlocate`
 
 **Důležité upozornění**
-Všechna hesla jsou nastavena při každé instalaci stejně. Je tedy nutné změnit heslo do administrace Krameria (krameriusAdmin).
+Heslo do administrace Krameria je při každé instalace stejné, je nutné ho změnit. Toto se netýká hesla do Fedory, které je při každé instalace jiné.
 
 
 
