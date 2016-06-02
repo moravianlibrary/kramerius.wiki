@@ -22,6 +22,7 @@ Přepneme se do větve mzkgrafika. z větvě mzkgrafika [provedeme rebase](https
 
 Přepneme se do větvě mzkgrafika_5.3.3 a provedeme fast-forward merge
 
+    $ git checkout mzkgrafika_5.3.3
     $ git merge mzkgrafika
 
 Vše uložíme do repozitáře
