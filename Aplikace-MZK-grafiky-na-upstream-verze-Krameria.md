@@ -12,9 +12,11 @@ Stáhneme všechny změny z upstremu (ceskaexpedice/kramerius)
     $ git fetch upstream
 
 Z tagu 5.3.3 (verze Kramerius 5.3.3) [vytvoříme novou větev](https://git-scm.com/book/en/v2/Git-Basics-Tagging#Checking-out-Tags) mzkgrafika_5.3.3 a přepneme se do ní.
+
     $ git branch mzkgrafika_5.3.3 5.3.3
 
 Přepneme se do větve mzkgrafika. z větvě mzkgrafika [provedeme rebase](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase) do větve mzkgrafika_5.3.3
+
     $ git checkout mzkgrafika
     $ git rebase mzkgrafika_5.3.3
 
