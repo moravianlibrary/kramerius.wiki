@@ -8,9 +8,11 @@
 # Sestavení modulu search
 
 ## Gradle build v Idea
-Soubor pro Gradle build je v `search/build.gradle`
+Run/Debug Configurations -> Gradle
 
-http://stackoverflow.com/a/37418429/1303387
+Gradle project: vybereme celý projekt Kramerius přes [ikonou složky](http://stackoverflow.com/a/37418429/1303387), ne přes `...` 
+V Idei 16 nám to způsobilo [tuto chybu](https://gist.github.com/kenji1322/1e59426f0f264e06a61946c657c196c6) při buildu
+
 
 tasks:
 clean build
