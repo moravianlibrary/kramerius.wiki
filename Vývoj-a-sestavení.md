@@ -10,6 +10,8 @@
 ## Gradle build v Idea
 Soubor pro Gradle build je v `search/build.gradle`
 
+http://stackoverflow.com/a/37418429/1303387
+
 tasks:
 clean build
 
