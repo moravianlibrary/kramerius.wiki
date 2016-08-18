@@ -1,4 +1,4 @@
-# Import od ItelliJ IDEA
+# Import od IntelliJ IDEA
 
 1. Otevřeme Ideu -> import project, kde najdeme složku Krameria 
 3. Vybereme *Import project from external model* -> Gradle
