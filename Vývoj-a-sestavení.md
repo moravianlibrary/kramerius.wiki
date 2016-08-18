@@ -1,6 +1,13 @@
-#Sestavení modulu search
+# Import od ItelliJ IDEA
 
-##Gradle build v Idea
+1. Otevřeme Ideu -> import project, kde najdeme složku Krameria 
+3. Vybereme *Import project from external model* -> Gradle
+4. Vybereme *Use default gradle wrapper (recommended)*. Tato možnost nemusí být dostupná, potom tedy vybereme *Use customizable gradle wrapper*. Tyto nastavení znamenají, že Idea bude používat vlastní *Gradle* (v jej Linuxu nemusíme instalovat)
+5. Zvolíme *Gradle JVM*. Pozor toto je *JVM*, který používá Gradle, a ne kód projektu. Asi bude nutné vložit do souboru *.profile* cestu ke staženému Oracle JDK např.: `export JAVA_HOME=~/jdk1.7.0_79`
+
+# Sestavení modulu search
+
+## Gradle build v Idea
 Soubor pro Gradle build je v `search/build.gradle`
 
 tasks:
